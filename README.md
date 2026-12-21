@@ -68,6 +68,7 @@ Any questions? Message me on [Twitter](https://twitter.com/KarelDoostrlnck).
 * [Codex Readme - Readme generator](https://github.com/tom-doerr/codex-readme)
 * [Zsh Codex - AI in the command line](https://github.com/tom-doerr/zsh_codex)
 * [Skriptorium - Documentation generation cli](https://github.com/sigma-andex/skriptorium)
+* [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) that checks `robots.txt` across 16 AI crawlers, `llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key.
 
 ### Repositories
 * [Computational chemistry natural language command line interface](https://github.com/whitead/nlcc)
